@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+env/
+.env
+.env.*
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Airflow / Docker
+logs/
+airflow_home/
+include/raw/
+include/processed/
+
+# Parquet / data artifacts
+*.parquet
+*.log
+
+# Node / yarn (if any)
+node_modules/

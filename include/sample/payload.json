@@ -1,0 +1,38 @@
+[
+  {
+    "repo": "example-repo",
+    "pull": {
+      "number": 123,
+      "title": "Fix CI",
+      "merged_at": "2024-06-20T12:34:56Z",
+      "user": {
+        "login": "octocat"
+      }
+    },
+    "reviews": [
+      {
+        "state": "APPROVED"
+      }
+    ],
+    "commits": [
+      {
+        "sha": "abc",
+        "author": {
+          "name": "octocat",
+          "email": "octo@hub",
+          "date": "2024-06-20T12:00:00Z"
+        }
+      }
+    ],
+    "combined_status": {
+      "state": "success"
+    },
+    "check_runs": [
+      {
+        "name": "build",
+        "conclusion": "success",
+        "completed_at": "2024-06-20T12:30:00Z"
+      }
+    ]
+  }
+]

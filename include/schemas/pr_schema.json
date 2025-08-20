@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PR enriched payload",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "repo": { "type": "string" },
+      "pull": {
+        "type": "object",
+        "properties": {
+          "number": { "type": "integer" },
+          "title": { "type": "string" },
+          "state": { "type": "string" },
+          "merged_at": { "type": ["string", "null"] },
+          "user": {
+            "type": "object",
+            "properties": { "login": { "type": "string" }, "id": { "type": "integer" } }
+          },
+          "base": { "type": "object" },
+          "head": { "type": "object" }
+        },
+        "required": ["number", "title", "state", "merged_at", "user"]
+      },
+      "reviews": { "type": "array" },
+      "commits": { "type": "array" },
+      "combined_status": { "type": ["object", "array"] },
+      "check_runs": { "type": "array" }
+    },
+    "required": ["repo", "pull", "reviews", "commits", "check_runs"]
+  }
+}
